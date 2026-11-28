@@ -1,4 +1,4 @@
-# Bộ nhân mul16 – <Huỳnh Trọng Nghĩa>, <77482403493> -repo bo nhan
+# Bộ nhân mul16 – <Huỳnh Trọng Nghĩa>, <77482403493> -repo bo nhan -Lab 3
 Repo `lab3-<MSSV>`: Lab 3, sau đó dùng tiếp cho các lab bộ nhân. Đặc tả: `doc/dac-ta.md`.
 
 | Thư mục | Nội dung |
